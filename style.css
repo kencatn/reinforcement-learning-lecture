@@ -1,0 +1,25 @@
+/* Slidev default theme treats h1 + p as a subtitle. Use normal body text. */
+.slidev-layout h1 + p {
+  opacity: 1;
+  margin-top: 0.75rem;
+}
+/* Give table headers a clear hierarchy without changing individual Markdown tables. */
+.slidev-layout table thead th {
+  font-weight: 700;
+  background-color: rgba(20, 126, 113, 0.10);
+  border-bottom: 2px solid #76918e;
+}
+.slidev-layout table tbody td {
+  border-bottom: 1px solid rgba(118, 145, 142, 0.30);
+}
+
+/* Vertical rules make columns easier to distinguish. */
+.slidev-layout table {
+  border-collapse: collapse;
+  border: 1px solid rgba(118, 145, 142, 0.65);
+}
+.slidev-layout table th,
+.slidev-layout table td {
+  border-left: 1px solid rgba(118, 145, 142, 0.65);
+  border-right: 1px solid rgba(118, 145, 142, 0.65);
+}

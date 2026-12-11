@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 772 274" width="772" height="274" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<text x="188.0" y="26" font-size="19" fill="#222" font-weight="700" text-anchor="middle">学習した迷路</text>
+<rect x="20" y="40" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="76" y="40" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="132" y="40" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="188" y="40" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="244" y="40" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="300" y="40" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<text x="328.0" y="75.0" text-anchor="middle" font-size="20" font-weight="700" fill="#b7791f">鍵</text>
+<rect x="20" y="96" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="76" y="96" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="132" y="96" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="188" y="96" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="244" y="96" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="300" y="96" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="20" y="152" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="76" y="152" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="132" y="152" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="188" y="152" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="244" y="152" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="300" y="152" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="20" y="208" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<text x="48.0" y="243.0" text-anchor="middle" font-size="20" font-weight="700" fill="#1a7f37">S</text>
+<rect x="76" y="208" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="132" y="208" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="188" y="208" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="244" y="208" width="56" height="56" fill="#fde2e2" stroke="#c8c8c8"/>
+<text x="272.0" y="243.0" text-anchor="middle" font-size="20" font-weight="700" fill="#c53030">扉</text>
+<rect x="300" y="208" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="20" y="40" width="336" height="224" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="42.0" y1="236.0" x2="42.0" y2="191.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="42.0,180.0 48.0,191.0 36.0,191.0" fill="#d97706"/>
+<line x1="48.0" y1="174.0" x2="93.0" y2="174.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="104.0,174.0 93.0,180.0 93.0,168.0" fill="#d97706"/>
+<line x1="104.0" y1="174.0" x2="149.0" y2="174.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="160.0,174.0 149.0,180.0 149.0,168.0" fill="#d97706"/>
+<line x1="160.0" y1="174.0" x2="205.0" y2="174.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="216.0,174.0 205.0,180.0 205.0,168.0" fill="#d97706"/>
+<line x1="216.0" y1="174.0" x2="261.0" y2="174.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="272.0,174.0 261.0,180.0 261.0,168.0" fill="#d97706"/>
+<line x1="272.0" y1="174.0" x2="317.0" y2="174.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="328.0,174.0 317.0,180.0 317.0,168.0" fill="#d97706"/>
+<line x1="322.0" y1="180.0" x2="322.0" y2="135.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="322.0,124.0 328.0,135.0 316.0,135.0" fill="#d97706"/>
+<line x1="322.0" y1="124.0" x2="322.0" y2="79.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="322.0,68.0 328.0,79.0 316.0,79.0" fill="#d97706"/>
+<line x1="334.0" y1="68.0" x2="334.0" y2="113.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="334.0,124.0 328.0,113.0 340.0,113.0" fill="#d97706"/>
+<line x1="334.0" y1="124.0" x2="334.0" y2="169.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="334.0,180.0 328.0,169.0 340.0,169.0" fill="#d97706"/>
+<line x1="328.0" y1="186.0" x2="283.0" y2="186.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="272.0,186.0 283.0,180.0 283.0,192.0" fill="#d97706"/>
+<line x1="266.0" y1="180.0" x2="266.0" y2="225.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="266.0,236.0 260.0,225.0 272.0,225.0" fill="#d97706"/>
+<text x="584.0" y="26" font-size="19" fill="#222" font-weight="700" text-anchor="middle">扉の位置だけ変えた迷路</text>
+<rect x="416" y="40" width="56" height="56" fill="#fde2e2" stroke="#c8c8c8"/>
+<text x="444.0" y="75.0" text-anchor="middle" font-size="20" font-weight="700" fill="#c53030">扉</text>
+<rect x="472" y="40" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="528" y="40" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="584" y="40" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="640" y="40" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="696" y="40" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<text x="724.0" y="75.0" text-anchor="middle" font-size="20" font-weight="700" fill="#b7791f">鍵</text>
+<rect x="416" y="96" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="472" y="96" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="528" y="96" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="584" y="96" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="640" y="96" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="696" y="96" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="416" y="152" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="472" y="152" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="528" y="152" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="584" y="152" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="640" y="152" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="696" y="152" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="416" y="208" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<text x="444.0" y="243.0" text-anchor="middle" font-size="20" font-weight="700" fill="#1a7f37">S</text>
+<rect x="472" y="208" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="528" y="208" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="584" y="208" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="640" y="208" width="56" height="56" fill="#f3f3f3" stroke="#c8c8c8"/>
+<rect x="696" y="208" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="416" y="40" width="336" height="224" fill="none" stroke="#222" stroke-width="2"/>
+<text x="668.0" y="242.0" font-size="13" fill="#999" text-anchor="middle">元の扉</text>
+<line x1="438.0" y1="236.0" x2="438.0" y2="191.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="438.0,180.0 444.0,191.0 432.0,191.0" fill="#d97706"/>
+<line x1="444.0" y1="174.0" x2="489.0" y2="174.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="500.0,174.0 489.0,180.0 489.0,168.0" fill="#d97706"/>
+<line x1="500.0" y1="174.0" x2="545.0" y2="174.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="556.0,174.0 545.0,180.0 545.0,168.0" fill="#d97706"/>
+<line x1="556.0" y1="174.0" x2="601.0" y2="174.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="612.0,174.0 601.0,180.0 601.0,168.0" fill="#d97706"/>
+<line x1="612.0" y1="174.0" x2="657.0" y2="174.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="668.0,174.0 657.0,180.0 657.0,168.0" fill="#d97706"/>
+<line x1="668.0" y1="174.0" x2="713.0" y2="174.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="724.0,174.0 713.0,180.0 713.0,168.0" fill="#d97706"/>
+<line x1="718.0" y1="180.0" x2="718.0" y2="135.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="718.0,124.0 724.0,135.0 712.0,135.0" fill="#d97706"/>
+<line x1="718.0" y1="124.0" x2="718.0" y2="79.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="718.0,68.0 724.0,79.0 712.0,79.0" fill="#d97706"/>
+<line x1="730.0" y1="68.0" x2="730.0" y2="113.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="730.0,124.0 724.0,113.0 736.0,113.0" fill="#d97706"/>
+<line x1="730.0" y1="124.0" x2="730.0" y2="169.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="730.0,180.0 724.0,169.0 736.0,169.0" fill="#d97706"/>
+<line x1="724.0" y1="186.0" x2="679.0" y2="186.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="668.0,186.0 679.0,180.0 679.0,192.0" fill="#d97706"/>
+<line x1="662.0" y1="180.0" x2="662.0" y2="225.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="662.0,236.0 656.0,225.0 668.0,225.0" fill="#d97706"/>
+<line x1="674.0" y1="236.0" x2="674.0" y2="191.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,180.0 680.0,191.0 668.0,191.0" fill="#d97706"/>
+<line x1="674.0" y1="180.0" x2="674.0" y2="225.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,236.0 668.0,225.0 680.0,225.0" fill="#d97706"/>
+<line x1="674.0" y1="236.0" x2="674.0" y2="191.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,180.0 680.0,191.0 668.0,191.0" fill="#d97706"/>
+<line x1="674.0" y1="180.0" x2="674.0" y2="225.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,236.0 668.0,225.0 680.0,225.0" fill="#d97706"/>
+<line x1="674.0" y1="236.0" x2="674.0" y2="191.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,180.0 680.0,191.0 668.0,191.0" fill="#d97706"/>
+<line x1="674.0" y1="180.0" x2="674.0" y2="225.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,236.0 668.0,225.0 680.0,225.0" fill="#d97706"/>
+<line x1="674.0" y1="236.0" x2="674.0" y2="191.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,180.0 680.0,191.0 668.0,191.0" fill="#d97706"/>
+<line x1="674.0" y1="180.0" x2="674.0" y2="225.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,236.0 668.0,225.0 680.0,225.0" fill="#d97706"/>
+<line x1="674.0" y1="236.0" x2="674.0" y2="191.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,180.0 680.0,191.0 668.0,191.0" fill="#d97706"/>
+<line x1="674.0" y1="180.0" x2="674.0" y2="225.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,236.0 668.0,225.0 680.0,225.0" fill="#d97706"/>
+<line x1="674.0" y1="236.0" x2="674.0" y2="191.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,180.0 680.0,191.0 668.0,191.0" fill="#d97706"/>
+<line x1="674.0" y1="180.0" x2="674.0" y2="225.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,236.0 668.0,225.0 680.0,225.0" fill="#d97706"/>
+<line x1="674.0" y1="236.0" x2="674.0" y2="191.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,180.0 680.0,191.0 668.0,191.0" fill="#d97706"/>
+<line x1="674.0" y1="180.0" x2="674.0" y2="225.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,236.0 668.0,225.0 680.0,225.0" fill="#d97706"/>
+<line x1="674.0" y1="236.0" x2="674.0" y2="191.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,180.0 680.0,191.0 668.0,191.0" fill="#d97706"/>
+<line x1="674.0" y1="180.0" x2="674.0" y2="225.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,236.0 668.0,225.0 680.0,225.0" fill="#d97706"/>
+<line x1="674.0" y1="236.0" x2="674.0" y2="191.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,180.0 680.0,191.0 668.0,191.0" fill="#d97706"/>
+<line x1="674.0" y1="180.0" x2="674.0" y2="225.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="674.0,236.0 668.0,225.0 680.0,225.0" fill="#d97706"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiMjY5ZWUwZi02OGUyLTRmNDUtODFhZi1mNjg5ZmRkN2E1ZmYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCdJDzWJIapdFMxFPAZb2G0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjOGI4ZWYxZS1iNDViLTQxMDAtOTg3OC01YzIyZGZmYTJkMTJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoO2lDD3s+cUTBseQH5kcmcAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggIJFJwqbGN0xHO8FgK7pyDHrgSt9dZz27evaNgHoeXM6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJEiHJe0aOya0JrFBW87gO4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEMpJjVeF2ZBrK19so/7blX1J92rVuRUM/JLtGUqy6QqZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTEWZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmIyNjllZTBmLTY4ZTItNGY0NS04MWFmLWY2ODlmZGQ3YTVmZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQyYjM5NWQ0LWNhNjMtNDYyOS05MzI4LTI3YWM1NzQxMjNhY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAgkUnCpsY3TEc7wWArunIMeuBK311nPbt69o2Aeh5czqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggfv4vXggVknHnzP40jnhyFSzHOf/yMV23HjAlKMaf46CiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg2izY3lpV9CmYdDVdbk982AotwLArRyKmJjmtAhdn7AZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNFg04/hx1DY7aBvdP3qRds7G+XYdhNMxYgzt+N9t9rYqSEtFDZ4shszK5RAGQvNMsrWULXqX5LZVs782cwXqaA=</c2pa:manifest></metadata></svg>

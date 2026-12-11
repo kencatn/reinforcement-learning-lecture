@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 264" width="776" height="264" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="20" y="20" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="76" y="20" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="132" y="20" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="188" y="20" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="244" y="20" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="300" y="20" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<text x="328.0" y="55.0" text-anchor="middle" font-size="20" font-weight="700" fill="#b7791f">鍵</text>
+<rect x="20" y="76" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="76" y="76" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="132" y="76" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="188" y="76" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="244" y="76" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="300" y="76" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="20" y="132" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="76" y="132" width="56" height="56" fill="#fff1d6" stroke="#c8c8c8"/>
+<rect x="132" y="132" width="56" height="56" fill="#fff1d6" stroke="#c8c8c8"/>
+<rect x="188" y="132" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="244" y="132" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="300" y="132" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="20" y="188" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<text x="48.0" y="223.0" text-anchor="middle" font-size="20" font-weight="700" fill="#1a7f37">S</text>
+<rect x="76" y="188" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="132" y="188" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="188" y="188" width="56" height="56" fill="#fff" stroke="#c8c8c8"/>
+<rect x="244" y="188" width="56" height="56" fill="#fde2e2" stroke="#c8c8c8"/>
+<text x="272.0" y="223.0" text-anchor="middle" font-size="20" font-weight="700" fill="#c53030">扉</text>
+<rect x="300" y="188" width="56" height="56" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="20" y="20" width="336" height="224" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="42.0" y1="216.0" x2="42.0" y2="171.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="42.0,160.0 48.0,171.0 36.0,171.0" fill="#d97706"/>
+<line x1="48.0" y1="154.0" x2="93.0" y2="154.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="104.0,154.0 93.0,160.0 93.0,148.0" fill="#d97706"/>
+<line x1="104.0" y1="154.0" x2="149.0" y2="154.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="160.0,154.0 149.0,160.0 149.0,148.0" fill="#d97706"/>
+<line x1="160.0" y1="166.0" x2="115.0" y2="166.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="104.0,166.0 115.0,160.0 115.0,172.0" fill="#d97706"/>
+<line x1="104.0" y1="166.0" x2="149.0" y2="166.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="160.0,166.0 149.0,172.0 149.0,160.0" fill="#d97706"/>
+<line x1="160.0" y1="166.0" x2="115.0" y2="166.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="104.0,166.0 115.0,160.0 115.0,172.0" fill="#d97706"/>
+<line x1="104.0" y1="166.0" x2="149.0" y2="166.0" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+<polygon points="160.0,166.0 149.0,172.0 149.0,160.0" fill="#d97706"/>
+<text x="381" y="34" font-size="16" fill="#222" text-anchor="start">補助報酬：ゴールまでの残りの道のりが縮んだら +3</text>
+<text x="381" y="58" font-size="16" fill="#c05621" font-weight="700" text-anchor="start">学習の結果：途中の2マスを行ったり来たりし続ける</text>
+<text x="381" y="82" font-size="16" fill="#222" text-anchor="start"></text>
+<text x="381" y="106" font-size="16" fill="#222" font-weight="700" text-anchor="start">1往復（2手）の損得</text>
+<text x="381" y="130" font-size="16" fill="#222" text-anchor="start">　近づく：−1 + 3 = +2　　離れる：−1</text>
+<text x="381" y="154" font-size="16" fill="#c05621" text-anchor="start">　→ 往復するたびに +1。ゴールするより得</text>
+<text x="381" y="178" font-size="16" fill="#222" text-anchor="start"></text>
+<text x="381" y="202" font-size="16" fill="#1a7f37" font-weight="700" text-anchor="start">直し方：離れたら −3 にする（距離の差）</text>
+<text x="381" y="226" font-size="16" fill="#1a7f37" text-anchor="start">　→ 1往復で −2。最短12手でゴールする</text>
+</svg>

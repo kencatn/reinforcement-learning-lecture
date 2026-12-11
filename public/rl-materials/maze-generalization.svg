@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 912 276" width="912" height="276" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<text x="152.0" y="30" font-size="16" fill="#222" font-weight="700" text-anchor="middle">表形式</text>
+<text x="152.0" y="50" font-size="12" fill="#555" text-anchor="middle">そのマスだけ動く</text>
+<rect x="20" y="60" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="42.0" y="87.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="64" y="60" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="86.0" y="87.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="108" y="60" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="130.0" y="87.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="152" y="60" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="174.0" y="87.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="196" y="60" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="240" y="60" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="262.0" y="87.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="20" y="104" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="42.0" y="131.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="64" y="104" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="108" y="104" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="152" y="104" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="174.0" y="131.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="196" y="104" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="240" y="104" width="44" height="44" fill="#e68c28" stroke="#c8c8c8"/>
+<text x="262.0" y="131.0" font-size="13" fill="#222" text-anchor="middle">+1.0</text>
+<rect x="20" y="148" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="42.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="64" y="148" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="86.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="108" y="148" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="130.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="152" y="148" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="174.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="196" y="148" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="218.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="240" y="148" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="262.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="20" y="192" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="42.0" y="219.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="64" y="192" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="108" y="192" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="130.0" y="219.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="152" y="192" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="174.0" y="219.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="196" y="192" width="44" height="44" fill="#fde2e2" stroke="#c8c8c8"/>
+<text x="218.0" y="220.0" font-size="15" fill="#c53030" font-weight="700" text-anchor="middle">扉</text>
+<rect x="240" y="192" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="242" y="106" width="40" height="40" fill="none" stroke="#c05621" stroke-width="3"/>
+<rect x="20" y="60" width="264" height="176" fill="none" stroke="#222" stroke-width="2"/>
+<text x="456.0" y="30" font-size="16" fill="#222" font-weight="700" text-anchor="middle">道のりの近さで動かす</text>
+<text x="456.0" y="50" font-size="12" fill="#555" text-anchor="middle">通れる道のりで近いマスほど同じ向きに動く</text>
+<rect x="324" y="60" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="346.0" y="87.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="368" y="60" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="390.0" y="87.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="412" y="60" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="434.0" y="87.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="456" y="60" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="478.0" y="87.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="500" y="60" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="544" y="60" width="44" height="44" fill="#eca95f" stroke="#c8c8c8"/>
+<text x="566.0" y="87.0" font-size="13" fill="#222" text-anchor="middle">+0.7</text>
+<rect x="324" y="104" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="346.0" y="131.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="368" y="104" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="412" y="104" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="456" y="104" width="44" height="44" fill="#fffefd" stroke="#c8c8c8"/>
+<text x="478.0" y="131.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="500" y="104" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="544" y="104" width="44" height="44" fill="#e68c28" stroke="#c8c8c8"/>
+<text x="566.0" y="131.0" font-size="13" fill="#222" text-anchor="middle">+1.0</text>
+<rect x="324" y="148" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="346.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="368" y="148" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="390.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="412" y="148" width="44" height="44" fill="#fffefd" stroke="#c8c8c8"/>
+<text x="434.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="456" y="148" width="44" height="44" fill="#fdf7f0" stroke="#c8c8c8"/>
+<text x="478.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">+0.1</text>
+<rect x="500" y="148" width="44" height="44" fill="#f7dcbd" stroke="#c8c8c8"/>
+<text x="522.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">+0.3</text>
+<rect x="544" y="148" width="44" height="44" fill="#eca95f" stroke="#c8c8c8"/>
+<text x="566.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">+0.7</text>
+<rect x="324" y="192" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="346.0" y="219.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="368" y="192" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="412" y="192" width="44" height="44" fill="#ffffff" stroke="#c8c8c8"/>
+<text x="434.0" y="219.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="456" y="192" width="44" height="44" fill="#fffefd" stroke="#c8c8c8"/>
+<text x="478.0" y="219.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="500" y="192" width="44" height="44" fill="#fde2e2" stroke="#c8c8c8"/>
+<text x="522.0" y="220.0" font-size="15" fill="#c53030" font-weight="700" text-anchor="middle">扉</text>
+<rect x="544" y="192" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="546" y="106" width="40" height="40" fill="none" stroke="#c05621" stroke-width="3"/>
+<rect x="324" y="60" width="264" height="176" fill="none" stroke="#222" stroke-width="2"/>
+<text x="760.0" y="30" font-size="16" fill="#222" font-weight="700" text-anchor="middle">座標の直線で表す</text>
+<text x="760.0" y="50" font-size="12" fill="#555" text-anchor="middle">壁の向こうも動き、遠い側は逆向きに動く</text>
+<rect x="628" y="60" width="44" height="44" fill="#95b5dc" stroke="#c8c8c8"/>
+<text x="650.0" y="87.0" font-size="13" fill="#222" text-anchor="middle">−0.5</text>
+<rect x="672" y="60" width="44" height="44" fill="#d3e0f0" stroke="#c8c8c8"/>
+<text x="694.0" y="87.0" font-size="13" fill="#222" text-anchor="middle">−0.2</text>
+<rect x="716" y="60" width="44" height="44" fill="#fdf4eb" stroke="#c8c8c8"/>
+<text x="738.0" y="87.0" font-size="13" fill="#222" text-anchor="middle">+0.1</text>
+<rect x="760" y="60" width="44" height="44" fill="#f5d0a7" stroke="#c8c8c8"/>
+<text x="782.0" y="87.0" font-size="13" fill="#222" text-anchor="middle">+0.4</text>
+<rect x="804" y="60" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="848" y="60" width="44" height="44" fill="#e68c28" stroke="#c8c8c8"/>
+<text x="870.0" y="87.0" font-size="13" fill="#222" text-anchor="middle">+1.0</text>
+<rect x="628" y="104" width="44" height="44" fill="#8bafd8" stroke="#c8c8c8"/>
+<text x="650.0" y="131.0" font-size="13" fill="#222" text-anchor="middle">−0.6</text>
+<rect x="672" y="104" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="716" y="104" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="760" y="104" width="44" height="44" fill="#f6d5b1" stroke="#c8c8c8"/>
+<text x="782.0" y="131.0" font-size="13" fill="#222" text-anchor="middle">+0.4</text>
+<rect x="804" y="104" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="848" y="104" width="44" height="44" fill="#e68c28" stroke="#c8c8c8"/>
+<text x="870.0" y="131.0" font-size="13" fill="#222" text-anchor="middle">+1.0</text>
+<rect x="628" y="148" width="44" height="44" fill="#82a8d5" stroke="#c8c8c8"/>
+<text x="650.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">−0.6</text>
+<rect x="672" y="148" width="44" height="44" fill="#c0d3ea" stroke="#c8c8c8"/>
+<text x="694.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">−0.3</text>
+<rect x="716" y="148" width="44" height="44" fill="#fefeff" stroke="#c8c8c8"/>
+<text x="738.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">0</text>
+<rect x="760" y="148" width="44" height="44" fill="#f7dbbb" stroke="#c8c8c8"/>
+<text x="782.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">+0.3</text>
+<rect x="804" y="148" width="44" height="44" fill="#efb677" stroke="#c8c8c8"/>
+<text x="826.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">+0.6</text>
+<rect x="848" y="148" width="44" height="44" fill="#e79232" stroke="#c8c8c8"/>
+<text x="870.0" y="175.0" font-size="13" fill="#222" text-anchor="middle">+1.0</text>
+<rect x="628" y="192" width="44" height="44" fill="#78a2d2" stroke="#c8c8c8"/>
+<text x="650.0" y="219.0" font-size="13" fill="#222" text-anchor="middle">−0.7</text>
+<rect x="672" y="192" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="716" y="192" width="44" height="44" fill="#f5f8fc" stroke="#c8c8c8"/>
+<text x="738.0" y="219.0" font-size="13" fill="#222" text-anchor="middle">−0.1</text>
+<rect x="760" y="192" width="44" height="44" fill="#f8e0c6" stroke="#c8c8c8"/>
+<text x="782.0" y="219.0" font-size="13" fill="#222" text-anchor="middle">+0.3</text>
+<rect x="804" y="192" width="44" height="44" fill="#fde2e2" stroke="#c8c8c8"/>
+<text x="826.0" y="220.0" font-size="15" fill="#c53030" font-weight="700" text-anchor="middle">扉</text>
+<rect x="848" y="192" width="44" height="44" fill="#4a4a4a" stroke="#c8c8c8"/>
+<rect x="850" y="106" width="40" height="40" fill="none" stroke="#c05621" stroke-width="3"/>
+<rect x="628" y="60" width="264" height="176" fill="none" stroke="#222" stroke-width="2"/>
+<text x="456.0" y="264" font-size="13" fill="#333" text-anchor="middle">橙の枠のマスで推定を +1 動かしたとき、ほかのマスの推定がどれだけ動くか（橙：同じ向き、青：逆向き）</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmNzZkZjAxOC1mNTAxLTQyNGYtOGZiNi1mZTVjZGViNDFmOTUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMsysZ/8s1gXQkts9alEo/0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyNTQyNjYyZC0zNWY3LTRjOTMtYmRhOC02YzBmNTkzNTg4ZGZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoSU8Da3r35Ei1AVk3UKRR/wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggKlBeRkMSFqvFipixI2mZx/cK0krN5WqBvwOVAo03ZPukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLiQeIB1vRY23yKHQU3Yl88AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIM17PNnil1Qwblun8UvmBs5fc+4nK6hOdZOP3hDX1P9wZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS7fZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmY3NmRmMDE4LWY1MDEtNDI0Zi04ZmI2LWZlNWNkZWI0MWY5NS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmJiOGJkYmI5LWVhNDYtNGYyYy05YmEwLWY2MjBlMGYzYjg3MnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAqUF5GQxIWq8WKmLEjaZnH9wrSSs3laoG/A5UCjTdk+6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg0MKsEIgkxky5WgoXrv6Mmpfimbu6qekgngJD9ZFwoJ2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggrW73kGnKf1TlAEEg4bHrJ2K0HfOpwp6ee7XEsg+fIYZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJDtenHV2sjFJUpbDsArxJJLayM2vMc+9maqAtTe6EmFmUZHGnXQCZJfCieJZkA1iP9+1bONIm1VI/asDSM9ML8=</c2pa:manifest></metadata></svg>
